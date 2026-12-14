@@ -1,0 +1,14 @@
+{
+  "name": "Prism Pulse",
+  "short_name": "Prism Pulse",
+  "description": "You have no gun. Place prisms to deflect bullets.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#04060d",
+  "theme_color": "#22d3ee",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
